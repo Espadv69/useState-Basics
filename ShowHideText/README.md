@@ -1,3 +1,9 @@
-# 3️⃣ Show/Hide Text
+# Show/Hide Text with useState A simple React project demonstrating how to use the **useState** hook to toggle the visibility of text. This project is beginner-friendly and focuses on building intuition around state management in React. 
 
-📌 A button that toggles the visibility of a paragraph. This example teaches how to use useState to control component visibility dynamically.
+---
+
+## 🚀 Features 
+- Toggle text visibility using a button
+- Clear example of `useState` in action
+- Minimal and easy-to-understand code structure
+- Great starting point for learning React hooks
